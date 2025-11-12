@@ -1,21 +1,20 @@
-Dashboard de Accidentes de Tránsito en Tacna
-📘 Descripción del Proyecto
+# Dashboard de Accidentes de Tránsito en Tacna
+## Descripción del Proyecto
 
 El Dashboard de Accidentes de Tránsito en Tacna es una plataforma web interactiva desarrollada para el monitoreo y análisis de siniestros viales en la ciudad de Tacna.
-El sistema recopila información de fuentes noticiosas digitales locales mediante técnicas de web scraping, procesando y visualizando los datos en gráficos dinámicos y mapas interactivos.
-De esta manera, se facilita la interpretación de los datos y la toma de decisiones por parte de las autoridades, investigadores y ciudadanos interesados en la seguridad vial de la región.
+El sistema recopila información de fuentes noticiosas digitales locales mediante técnicas de web scraping, procesando y visualizando los datos en gráficos dinámicos y mapas interactivos que facilitan la interpretación y la toma de decisiones.
 
-El proyecto busca centralizar la información dispersa sobre accidentes de tránsito y ofrecer una herramienta moderna que permita identificar patrones, evaluar zonas críticas y comprender las causas más frecuentes de los siniestros.
+Este proyecto busca centralizar la información dispersa sobre accidentes de tránsito y brindar una herramienta útil para autoridades, investigadores y ciudadanos interesados en mejorar la seguridad vial y reducir los índices de siniestralidad en la región.
 
-🎯 Objetivo General
+## Objetivo General
 
 Desarrollar un dashboard interactivo para la visualización y análisis de accidentes de tránsito en Tacna, consolidando la información obtenida de medios noticiosos locales y presentándola mediante gráficos y mapas dinámicos.
 
-🎯 Objetivos Específicos
+## Objetivos Específicos
 
 Diseñar y desarrollar visualizaciones interactivas —mapas de calor, gráficos de barras, donut y otros tipos— que muestren la distribución geográfica, tipo, causa y frecuencia de los accidentes.
 
-Analizar la cobertura informativa para identificar patrones en las fuentes que reportan los incidentes (sitios web vs. canales de Telegram).
+Analizar la cobertura informativa para identificar patrones en las fuentes que reportan los incidentes (sitios web y canales de Telegram).
 
 Recopilar y organizar datos sobre accidentes de tránsito a partir de fuentes digitales locales mediante web scraping en Python.
 
@@ -23,43 +22,38 @@ Implementar un tablero dinámico que permita explorar la información por distri
 
 Optimizar la visualización de datos para que el análisis sea intuitivo, rápido y comprensible por diferentes públicos.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Componente | Tecnología
--- | --
-Lenguaje de programación | Python
-Procesamiento y limpieza de datos | Pandas
-Visualización | Power BI
-Web scraping | BeautifulSoup, Requests
-Control de versiones | GitHub
-Hosting / Nube | Microsoft Azure
+## Tecnologías Utilizadas
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+Lenguaje: Python
 
+Procesamiento de datos: Pandas
 
+Visualización: Power BI
 
-🗺️ Roadmap del Proyecto
+Web Scraping: BeautifulSoup, Requests
 
-Recolección y estructuración de datos a partir de fuentes locales.
+Control de versiones: GitHub
 
-Construcción de la base de datos limpia y normalizada.
+Hosting / Nube: Azure
 
-Desarrollo del dashboard con visualizaciones iniciales.
+## Roadmap
 
-Incorporación de filtros dinámicos (por tipo, fecha, distrito).
+Recolección y estructuración de datos.
 
-Publicación del dashboard en entorno en línea.
+Construcción de base de datos.
 
-Actualización automática de datos mediante scraping programado.
+Implementación inicial del dashboard.
 
-📊 Resultados Esperados
+Filtros dinámicos y exportación de reportes.
+
+Optimización y despliegue público.
+
+## Resultados Esperados
 
 Un dashboard actualizado que muestre los puntos críticos de accidentes en Tacna.
 
 Identificación de las causas más frecuentes y zonas de mayor riesgo.
 
-Mejora en la transparencia y acceso a la información pública sobre siniestros viales.
+Mejora en el acceso a la información pública sobre siniestros viales.
 
+Apoyo en la formulación de estrategias de prevención por parte de las autoridades locales.
